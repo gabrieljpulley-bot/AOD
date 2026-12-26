@@ -1,3 +1,4 @@
+name: Build Moto G54 AOD APK
 
 on:
   push:
